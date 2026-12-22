@@ -246,7 +246,7 @@ fn enter_in_the_week_grid_opens_the_selected_event_day() {
     );
 
     app.dispatch(Action::ViewWeek);
-    while app.focused_date < target {
+    while app.focused_date.week(chrono::Weekday::Mon).last_day() < target {
         app.dispatch(Action::NextPeriod);
     }
     assert!(
