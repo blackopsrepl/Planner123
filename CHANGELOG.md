@@ -1,6 +1,14 @@
 # Changelog
 
-All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
+All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
+
+## [0.6.13](https://github.com/blackopsrepl/Planner123/compare/v0.6.12...v0.6.13) (2026-12-22)
+
+
+### Bug Fixes
+
+* **build:** use Rustls to build on systems with OpenSSL 4 ([e958b15](https://github.com/blackopsrepl/Planner123/commit/e958b15acd4dd238e8be1771099788a8d103fc39))
+
 
 ## [0.6.12](https://github.com/blackopsrepl/Planner123/compare/v0.6.11...v0.6.12) (2026-10-30)
 

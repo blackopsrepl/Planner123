@@ -2027,7 +2027,7 @@ checksum = "7edddbd0b52d732b21ad9a5fab5c704c14cd949e5e9a1ec5929a24fded1b904c"
 
 [[package]]
 name = "planner123"
-version = "0.6.12"
+version = "0.6.13"
 dependencies = [
  "anyhow",
  "assert_cmd",
