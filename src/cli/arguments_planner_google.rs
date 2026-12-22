@@ -67,7 +67,6 @@ pub struct PlannerOptimizeArgs {
 pub struct PlannerSettingsArgs {
     #[arg(long)]
     pub timezone: Option<String>,
-    #[arg(long)]
     /// Replace weekly availability with one or more DAY=HH:MM-HH:MM windows.
     #[arg(long, value_name = "DAY=START-END")]
     pub availability: Vec<String>,
